@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="365" viewBox="0 0 1920 365"><defs>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4388F4"/><stop offset=".50" stop-color="#0F4CD6"/><stop offset="1" stop-color="#A0D6FB" stop-opacity=".03"/></linearGradient>
+<linearGradient id="appgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123862"/><stop offset=".55" stop-color="#F8FAFC"/><stop offset="1" stop-color="#08101D"/></linearGradient>
+<linearGradient id="bggrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05162C"/><stop offset=".5" stop-color="#0B2349"/><stop offset="1" stop-color="#030C1A"/></linearGradient>
+<radialGradient id="spot"><stop offset="0" stop-color="#00B5FF" stop-opacity=".28"/><stop offset="1" stop-color="#00B5FF" stop-opacity="0"/></radialGradient>
+<linearGradient id="heroFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#05162C"/><stop offset="1" stop-color="#102951"/></linearGradient>
+</defs><g transform="translate(18,12) scale(.43)"><path d="M198 158 C283 156 431 146 502 204 C559 251 570 328 529 408 L333 375 C420 375 452 355 453 326 C454 290 427 267 362 264 L195 264 Z" fill="#F8FAFC"/><path d="M156 374 L309 374 L569 647 L411 647 L251 468 L195 646 L66 646 Z" fill="#F8FAFC"/><path d="M475 110 C609 155 700 278 655 425" stroke="#5396F5" stroke-width="42" stroke-linecap="butt" fill="none"/>
+<path d="M511 29 C710 89 821 249 755 445" stroke="#0F4CD6" stroke-width="42" stroke-linecap="butt" fill="none"/><path d="M349 391 C525 447 717 512 896 570 L851 690 C670 585 497 454 349 391 Z" fill="url(#beam)"/></g>
+ <path d="M417 82 V310" stroke="#0F4CD6" stroke-width="4" opacity=".6"/>
+ <text x="456" y="175" fill="#F8FAFC" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="104" font-weight="800" letter-spacing="-2.5">RFeX</text>
+ <text x="459" y="243" fill="#F8FAFC" font-family="Arial, Helvetica, DejaVu Sans, sans-serif" font-size="37" font-weight="600">Experience Platform</text>
+ <path d="M458 267 H632" stroke="#0F4CD6" stroke-width="7" stroke-linecap="round" opacity=".9"/></svg>

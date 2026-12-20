@@ -1,0 +1,132 @@
+name: Release Signed Installers (Windows · macOS · Linux · SLSA)
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release version (e.g. 1.0.0)'
+        required: false
+        default: '1.0.0-rc.1'
+
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+
+jobs:
+  license-and-sbom-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: EmbarkStudios/cargo-deny-action@v2
+        with:
+          command: check licenses bans sources
+      - name: Run Geometry & Core Unit Tests
+        run: cargo test -p rustgis-geom
+
+  build-linux:
+    needs: license-and-sbom-gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Install Linux GUI & Packaging Dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libxkbcommon-dev libwayland-dev libgtk-3-dev rpm dpkg-dev
+      - name: Build Release Binaries
+        run: cargo build --release --locked -p rustgis -p rustgis-cli
+      - name: Package .tar.gz / .deb / .rpm / AppImage
+        run: |
+          VER="${GITHUB_REF_NAME#v}"
+          [ -n "$VER" ] || VER="${{ github.event.inputs.version || '1.0.0-rc.1' }}"
+          bash packaging/package.sh "$VER"
+      - name: Generate SHA256SUMS & Optional GPG Signature
+        env:
+          RFEX_GPG_PRIVATE_KEY: ${{ secrets.RFEX_GPG_PRIVATE_KEY }}
+          RFEX_GPG_PASSPHRASE: ${{ secrets.RFEX_GPG_PASSPHRASE }}
+        run: |
+          cd dist
+          sha256sum * > SHA256SUMS-linux.txt
+          if [ -n "$RFEX_GPG_PRIVATE_KEY" ]; then
+            echo "$RFEX_GPG_PRIVATE_KEY" | gpg --batch --import
+            echo "$RFEX_GPG_PASSPHRASE" | gpg --batch --yes --pinentry-mode loopback --passphrase-fd 0 --armor --detach-sign SHA256SUMS-linux.txt
+          fi
+      - uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: 'dist/*'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rfex-gis-ce-linux
+          path: dist/*
+
+  build-windows:
+    needs: license-and-sbom-gate
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Build Windows Release Binaries
+        run: cargo build --release --locked -p rustgis -p rustgis-cli
+      - name: Package Windows Portable ZIP / NSIS / MSI
+        shell: bash
+        run: |
+          VER="${GITHUB_REF_NAME#v}"
+          [ -n "$VER" ] || VER="${{ github.event.inputs.version || '1.0.0-rc.1' }}"
+          mkdir -p dist
+          zip -j "dist/RFeX-GIS-CE-${VER}-windows-x86_64.zip" target/release/rustgis.exe target/release/rustgis-cli.exe LICENSE ATTRIBUTION.md THIRD-PARTY-LICENSES.txt
+      - name: Sign Windows Binaries (Azure Trusted Signing — when configured)
+        if: ${{ secrets.AZURE_TENANT_ID != '' && secrets.AZURE_TRUSTED_SIGNING_ENDPOINT != '' }}
+        uses: azure/trusted-signing-action@v0.5.5
+        with:
+          azure-tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          azure-client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          azure-client-secret: ${{ secrets.AZURE_CLIENT_SECRET }}
+          endpoint: ${{ secrets.AZURE_TRUSTED_SIGNING_ENDPOINT }}
+          trusted-signing-account-name: ${{ secrets.AZURE_TRUSTED_SIGNING_ACCOUNT }}
+          certificate-profile-name: ${{ secrets.AZURE_TRUSTED_SIGNING_PROFILE }}
+          files-folder: 'dist'
+          files-folder-filter: 'exe,msi,msix'
+          file-digest: SHA256
+          timestamp-rfc3161: 'http://timestamp.acs.microsoft.com'
+          timestamp-digest: SHA256
+      - uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: 'dist/*'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rfex-gis-ce-windows
+          path: dist/*
+
+  build-macos:
+    needs: license-and-sbom-gate
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Build macOS ARM64 Release Binaries
+        run: cargo build --release --locked -p rustgis -p rustgis-cli
+      - name: Package & Sign/Notarize macOS DMG (when Apple Developer ID secrets configured)
+        env:
+          MACOS_SIGN_IDENTITY: ${{ secrets.MACOS_SIGN_IDENTITY }}
+          APPLE_API_KEY_ID: ${{ secrets.APPLE_API_KEY_ID }}
+          APPLE_API_ISSUER: ${{ secrets.APPLE_API_ISSUER }}
+          APPLE_API_KEY_BASE64: ${{ secrets.APPLE_API_KEY_BASE64 }}
+        run: |
+          VER="${GITHUB_REF_NAME#v}"
+          [ -n "$VER" ] || VER="${{ github.event.inputs.version || '1.0.0-rc.1' }}"
+          bash packaging/package.sh "$VER"
+      - uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: 'dist/*'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rfex-gis-ce-macos
+          path: dist/*
