@@ -83,7 +83,7 @@ jobs:
           zip -j "dist/RFeX-GIS-CE-${VER}-windows-x86_64.zip" target/release/rustgis.exe target/release/rustgis-cli.exe LICENSE ATTRIBUTION.md THIRD-PARTY-LICENSES.txt
       - name: Sign Windows Binaries (Azure Trusted Signing — when configured)
         if: ${{ secrets.AZURE_TENANT_ID != '' && secrets.AZURE_TRUSTED_SIGNING_ENDPOINT != '' }}
-        uses: azure/trusted-signing-action@v0.5.5
+        uses: azure/trusted-signing-action@v2.0.0
         with:
           azure-tenant-id: ${{ secrets.AZURE_TENANT_ID }}
           azure-client-id: ${{ secrets.AZURE_CLIENT_ID }}
