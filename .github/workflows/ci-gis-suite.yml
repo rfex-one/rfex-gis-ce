@@ -6,7 +6,7 @@ jobs:
   public-hygiene-gate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Verify Zero Internal AI Files or Upstream Telemetry Leaks
         run: |
           test ! -d .agents
@@ -19,7 +19,7 @@ jobs:
   rust-gis-and-sbom:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       - uses: EmbarkStudios/cargo-deny-action@v2
