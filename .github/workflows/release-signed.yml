@@ -61,7 +61,7 @@ jobs:
           fi
       - name: Attest Build Provenance (Public Repos Only)
         if: github.event.repository.visibility == 'public'
-        uses: actions/attest-build-provenance@v2
+        uses: actions/attest-build-provenance@v4
         with:
           subject-path: 'dist/*'
       - uses: actions/upload-artifact@v4
@@ -90,7 +90,7 @@ jobs:
           (cd dist && sha256sum * > SHA256SUMS-windows.txt)
       - name: Attest Build Provenance (Public Repos Only)
         if: github.event.repository.visibility == 'public'
-        uses: actions/attest-build-provenance@v2
+        uses: actions/attest-build-provenance@v4
         with:
           subject-path: 'dist/*'
       - uses: actions/upload-artifact@v4
@@ -121,7 +121,7 @@ jobs:
           (cd dist && shasum -a 256 * > SHA256SUMS-macos.txt)
       - name: Attest Build Provenance (Public Repos Only)
         if: github.event.repository.visibility == 'public'
-        uses: actions/attest-build-provenance@v2
+        uses: actions/attest-build-provenance@v4
         with:
           subject-path: 'dist/*'
       - uses: actions/upload-artifact@v4
