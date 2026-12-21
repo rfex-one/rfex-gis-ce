@@ -2,7 +2,7 @@
 
 ## Open the app
 
-- **In the browser**: open [web.rustgis.app](https://web.rustgis.app). Nothing to install.
+- **In the browser**: open [gis.rfex.app](https://gis.rfex.app). Nothing to install.
 - **On the desktop**: [install](installation.md) RustGIS and start it. On first launch it opens
   the World Atlas sample: countries, cities, rivers and lakes from Natural Earth.
 - **From source**:

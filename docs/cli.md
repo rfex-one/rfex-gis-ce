@@ -98,7 +98,7 @@ rustgis-cli run --data dem.tif \
 ```
 
 <figure markdown="span">
-  ![A map of Europe exported by rustgis-cli](https://assets.rustgis.app/images/cli-export.webp)
+  ![A map of Europe exported by rustgis-cli](https://gis.rfex.app/images/cli-export.webp)
   <figcaption>A map exported by <code>rustgis-cli</code>, with no window open.</figcaption>
 </figure>
 

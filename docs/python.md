@@ -1,7 +1,7 @@
 # Python
 
 [![PyPI](https://img.shields.io/pypi/v/rustgis.svg)](https://pypi.org/project/rustgis/)
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/opengeos/RustGIS/blob/main/apps/rustgis-python/examples/getting-started.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rfex-one/rfex-gis-ce/blob/main/apps/rustgis-python/examples/getting-started.ipynb)
 
 The `rustgis` package runs the RustGIS engine inside Python, headless. It opens data and
 projects, runs engine commands and geoprocessing tools, styles layers, renders maps and saves
@@ -15,8 +15,8 @@ has no wheel for it.
 pip install rustgis               # pip install "rustgis[geopandas]" for GeoDataFrames
 ```
 
-A [getting-started notebook](https://github.com/opengeos/RustGIS/blob/main/apps/rustgis-python/examples/getting-started.ipynb) walks
-through what follows; [open it in Colab](https://colab.research.google.com/github/opengeos/RustGIS/blob/main/apps/rustgis-python/examples/getting-started.ipynb) to try it without installing anything.
+A [getting-started notebook](https://github.com/rfex-one/rfex-gis-ce/blob/main/apps/rustgis-python/examples/getting-started.ipynb) walks
+through what follows; [open it in Colab](https://colab.research.google.com/github/rfex-one/rfex-gis-ce/blob/main/apps/rustgis-python/examples/getting-started.ipynb) to try it without installing anything.
 
 ## A first session
 
@@ -128,7 +128,7 @@ in the app. Use a zip for a Shapefile. The whole project goes across after each 
 simultaneous changes do not merge: the later one wins. A change made in the app replaces Python's
 project, so `m.undo()` undoes only what Python did since.
 
-The app is the [web app](installation.md), loaded from https://web.rustgis.app, so the
+The app is the [web app](installation.md), loaded from https://gis.rfex.app, so the
 notebook needs to be online. `Map(url=...)` or the `RUSTGIS_WEB_URL` environment variable points
 it at another copy (a self-hosted one, such as one built with the
 [Dockerfile](installation.md#self-host-the-web-app-with-docker), or `trunk serve` in

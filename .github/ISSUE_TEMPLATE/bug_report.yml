@@ -14,9 +14,9 @@ body:
     attributes:
       label: Before you start
       options:
-        - label: I searched the [existing issues](https://github.com/opengeos/RustGIS/issues) and did not find a duplicate.
+        - label: I searched the [existing issues](https://github.com/rfex-one/rfex-gis-ce/issues) and did not find a duplicate.
           required: true
-        - label: This is a bug report, not a usage question (questions belong in [Discussions](https://github.com/opengeos/RustGIS/discussions)).
+        - label: This is a bug report, not a usage question (questions belong in [Discussions](https://github.com/rfex-one/rfex-gis-ce/discussions)).
           required: true
   - type: textarea
     id: what-happened
@@ -52,7 +52,7 @@ body:
       options:
         - Desktop app (downloaded release)
         - Desktop app (built from source)
-        - Web app (https://web.rustgis.app)
+        - Web app (https://gis.rfex.app)
         - Command line (rustgis-cli)
     validations:
       required: true

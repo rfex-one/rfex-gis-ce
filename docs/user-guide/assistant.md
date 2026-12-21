@@ -1,7 +1,7 @@
 # AI Assistant
 
 <figure markdown="span">
-  ![The AI Assistant pane: asked for the five most populous African countries, it read the Countries table, selected them and zoomed to them](https://assets.rustgis.app/images/assistant.webp)
+  ![The AI Assistant pane: asked for the five most populous African countries, it read the Countries table, selected them and zoomed to them](https://gis.rfex.app/images/assistant.webp)
   <figcaption>The AI Assistant selects the five most populous African countries and zooms to them.</figcaption>
 </figure>
 
@@ -338,7 +338,7 @@ Plain HTTP is only used for servers on your computer or local network.
 
 In the web app, the browser calls the provider directly. Anthropic, OpenAI, Gemini,
 OpenRouter, Requesty and TrustedRouter accept that; a local Ollama server must allow the page's origin
-(`OLLAMA_ORIGINS=https://web.rustgis.app ollama serve`).
+(`OLLAMA_ORIGINS=https://gis.rfex.app ollama serve`).
 
 ## Retries and long conversations
 

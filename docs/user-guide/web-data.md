@@ -252,7 +252,7 @@ others) are listed, and **Add** adds the one chosen (`visual` first, often a PMT
 ### Sentinel-2 Explorer
 
 <figure markdown="span">
-  ![The Sentinel-2 Explorer in the Web Data pane over Bern: the clearest recent scenes as cards with previews, and their footprints drawn on the map](https://assets.rustgis.app/images/web-data.webp)
+  ![The Sentinel-2 Explorer in the Web Data pane over Bern: the clearest recent scenes as cards with previews, and their footprints drawn on the map](https://gis.rfex.app/images/web-data.webp)
   <figcaption>The Sentinel-2 Explorer: the clearest recent scenes where the map is, with their footprints.</figcaption>
 </figure>
 

@@ -1030,7 +1030,7 @@ serialization continue to use the original source data and existing read limits.
 ## Rasters
 
 <figure markdown="span">
-  ![A shaded-relief elevation raster of the Sierra Nevada with the Style tab open](https://assets.rustgis.app/images/raster.webp)
+  ![A shaded-relief elevation raster of the Sierra Nevada with the Style tab open](https://gis.rfex.app/images/raster.webp)
   <figcaption>An elevation raster of the Sierra Nevada with shaded-relief symbology.</figcaption>
 </figure>
 

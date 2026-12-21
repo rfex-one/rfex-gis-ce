@@ -22,7 +22,7 @@ from . import PathLike, RustGISError, Session, _Api
 
 #: The web app the widgets show; ``RUSTGIS_WEB_URL`` points them at another build (a local
 #: ``trunk serve``, a self-hosted copy).
-DEFAULT_URL = "https://web.rustgis.app/"
+DEFAULT_URL = "https://gis.rfex.app/"
 
 #: Files up to this size travel with the project, so the app in the browser shows them too. The
 #: whole project, base64 bytes and all (a third larger), crosses the notebook's websocket after

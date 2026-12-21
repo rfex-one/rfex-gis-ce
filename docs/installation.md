@@ -2,7 +2,7 @@
 
 ## Install with an agent
 
-Point your agent at the [RustGIS skill](https://github.com/opengeos/RustGIS/blob/main/skills/rustgis/SKILL.md)
+Point your agent at the [RustGIS skill](https://github.com/rfex-one/rfex-gis-ce/blob/main/skills/rustgis/SKILL.md)
 and ask it to install RustGIS. The skill picks the platform, installs the app and `rustgis-cli`,
 checks the release checksum, and registers the MCP server. The same skill is how an agent manages
 the desktop app that is already open.
@@ -16,9 +16,9 @@ signs the app and keeps it up to date:
 
 ## Download
 
-Each [GitHub release](https://github.com/opengeos/RustGIS/releases/latest) carries ready-to-run
+Each [GitHub release](https://github.com/rfex-one/rfex-gis-ce/releases/latest) carries ready-to-run
 builds of the desktop app and `rustgis-cli`. The same files, grouped by platform, are mirrored at
-**[downloads.rustgis.app](https://downloads.rustgis.app)**:
+**[github.com/rfex-one/rfex-gis-ce/releases](https://github.com/rfex-one/rfex-gis-ce/releases)**:
 
 | Platform | File |
 | --- | --- |
@@ -75,7 +75,7 @@ RustGIS is also published to these package managers, which keep it up to date:
 
 | Platform | Command |
 | --- | --- |
-| Windows x64 ([winget](https://learn.microsoft.com/windows/package-manager/)) | `winget install OpenGeos.RustGIS` (x64 only for now: on ARM64, use the ARM64 setup.exe or .msi above) |
+| Windows x64 ([winget](https://learn.microsoft.com/windows/package-manager/)) | `winget install RFeX.GIS.CE` (x64 only for now: on ARM64, use the ARM64 setup.exe or .msi above) |
 | macOS ([Homebrew](https://brew.sh)) | `brew install --cask opengeos/rustgis/rustgis` |
 | macOS and Linux, command-line tool only (Homebrew) | `brew install opengeos/rustgis/rustgis-cli` |
 | Arch Linux ([AUR](https://aur.archlinux.org/packages/rustgis-bin)) | `yay -S rustgis-bin` (or any AUR helper) |
@@ -97,7 +97,7 @@ the C code some dependencies bundle; see [Architecture](architecture.md#pure-rus
 (to download the sample data).
 
 ```sh
-git clone https://github.com/opengeos/RustGIS.git
+git clone https://github.com/rfex-one/rfex-gis-ce.git
 cd RustGIS
 cargo run --release -p rustgis            # the desktop app
 cargo build --release -p rustgis-cli      # the command-line tool
@@ -106,7 +106,7 @@ cargo build --release -p rustgis-cli      # the command-line tool
 The build downloads the Natural Earth sample data from
 [rustgis-assets](https://github.com/opengeos/rustgis-assets). To build offline, download
 `countries.geojson`, `countries_chn.geojson`, `cities.geojson`, `rivers.geojson` and
-`lakes.geojson` from `https://assets.rustgis.app/data/` once and point the build at them:
+`lakes.geojson` from `https://gis.rfex.app/data/` once and point the build at them:
 
 ```sh
 RUSTGIS_DATA_DIR=/path/to/data cargo build --release
@@ -119,12 +119,12 @@ RUSTGIS_DATA_DIR=/path/to/data cargo build --release
 | Linux (X11 and Wayland) | Supported |
 | macOS | Supported |
 | Windows | Supported |
-| Web browser | Supported: [web.rustgis.app](https://web.rustgis.app) (WebGPU or WebGL2), installable as an app on iOS, Android and desktops ([how](#install-the-web-app)) |
+| Web browser | Supported: [gis.rfex.app](https://gis.rfex.app) (WebGPU or WebGL2), installable as an app on iOS, Android and desktops ([how](#install-the-web-app)) |
 
 ## Web app
 
 RustGIS also runs in the browser, compiled to WebAssembly: open
-**[web.rustgis.app](https://web.rustgis.app)**. It is the same app, with these differences:
+**[gis.rfex.app](https://gis.rfex.app)**. It is the same app, with these differences:
 
 - **Open** and **Add Data** use the browser's file picker, and you can drop files on the page.
   GeoJSON, CSV, GeoTIFF, ASCII grids, `.rgis` projects and the other formats in
@@ -189,11 +189,11 @@ the project with the page that frames it through `postMessage` (the messages are
 
 The web app installs like an app on phones, tablets and computers, with its own icon and a window
 without the browser's toolbars, and starts without a network connection once it has been opened
-online. Nothing is downloaded from an app store, and it updates itself from web.rustgis.app.
+online. Nothing is downloaded from an app store, and it updates itself from gis.rfex.app.
 
 | Platform | How |
 | --- | --- |
-| iPhone and iPad | Open web.rustgis.app in Safari, tap **Share**, then **Add to Home Screen** |
+| iPhone and iPad | Open gis.rfex.app in Safari, tap **Share**, then **Add to Home Screen** |
 | Android | Open it in Chrome, tap the **⋮** menu, then **Install app** (or **Add to Home screen**) |
 | Windows, macOS, Linux, ChromeOS | In Chrome or Edge, click the install icon at the right of the address bar (or **⋮ › Cast, save and share › Install page as app**) |
 | Mac (Safari 17 or later) | **File › Add to Dock** |
@@ -226,7 +226,7 @@ stale cache.
 ### Self-host the static build
 
 Download `RustGIS-<version>-web.zip` from the
-[GitHub release](https://github.com/opengeos/RustGIS/releases) and unzip it into a directory of
+[GitHub release](https://github.com/rfex-one/rfex-gis-ce/releases) and unzip it into a directory of
 its own (or the document root, if the server serves nothing else). Serve it over HTTP, rather
 than opening `index.html` as a local file. For a local preview, run `python3 -m http.server 8080`
 from the extracted directory and open `http://localhost:8080/`. Browsers do not let a page opened
@@ -259,12 +259,12 @@ docker run --rm -p 8080:8080 rustgis
 
 The image holds only the built files and runs nginx as a non-root user on port 8080. Its pages
 check for a newer build on every load, so the app's new-version notice offers the next image you
-deploy. Unlike web.rustgis.app, it carries no analytics. Put it behind a reverse proxy that
+deploy. Unlike gis.rfex.app, it carries no analytics. Put it behind a reverse proxy that
 serves HTTPS: browsers install the app and start its service worker only over HTTPS (or on
 `localhost`). The app's addresses are relative, so the proxy can also serve it under a path,
 such as `https://example.com/rustgis/`, passing requests on without the path. Signing in to
 ArcGIS from your copy needs an OAuth app of your own whose redirect URLs list the copy's
-`oauth-callback.html`, as RustGIS's own app accepts only web.rustgis.app's (see
+`oauth-callback.html`, as RustGIS's own app accepts only gis.rfex.app's (see
 [Secured ArcGIS services](user-guide/data-formats.md#secured-arcgis-services)).
 
 The image is for the platform of the machine that builds it. To build it for another, such as
@@ -321,7 +321,7 @@ recovered from (an error in the AI Assistant, for example, stops the request and
 chat instead of closing the app). The next launch moves the log to `crash-last.log` and names the
 file in a notice.
 
-Attach it to a [bug report](https://github.com/opengeos/RustGIS/issues/new?template=bug_report.yml).
+Attach it to a [bug report](https://github.com/rfex-one/rfex-gis-ce/issues/new?template=bug_report.yml).
 It holds the version, the operating system, the error message and where in RustGIS it happened.
 An error message can quote what RustGIS was working on, such as a file path or a layer name, so
 read the log first and remove anything you don't want to share.

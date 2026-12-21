@@ -144,7 +144,7 @@ const MENUS: &[(&str, &[Entry])] = &[
             Item("RustGIS Help", Command("ui.learn", ""), None),
             Item("Keyboard Shortcuts", Command("ui.shortcuts", ""), None),
             Separator,
-            Item("Report an Issue", Command("ui.learn", r#"{"url":"https://github.com/opengeos/RustGIS/issues/new/choose"}"#), None),
+            Item("Report an Issue", Command("ui.learn", r#"{"url":"https://github.com/rfex-one/rfex-gis-ce/issues/new/choose"}"#), None),
         ],
     ),
 ];

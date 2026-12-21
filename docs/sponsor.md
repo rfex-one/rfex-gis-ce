@@ -1,7 +1,7 @@
 # Become a Sponsor
 
 RustGIS is free and open-source software, released under the
-[Apache License 2.0](https://github.com/opengeos/RustGIS/blob/main/LICENSE) and developed in
+[Apache License 2.0](https://github.com/rfex-one/rfex-gis-ce/blob/main/LICENSE) and developed in
 the open. There is no paid tier or seat licence. The desktop app and command line collect no
 analytics or usage telemetry; the hosted websites use analytics, as described in [Privacy](privacy.md).
 
@@ -24,16 +24,16 @@ Both go to [Qiusheng Wu](https://github.com/giswqs), the maintainer of RustGIS a
 ## What your sponsorship supports
 
 - **Development time**: new features from the
-  [roadmap](https://github.com/opengeos/RustGIS/blob/main/ROADMAP.md), bug fixes, and keeping
+  [roadmap](https://github.com/rfex-one/rfex-gis-ce/blob/main/ROADMAP.md), bug fixes, and keeping
   up with fast-moving dependencies such as egui, wgpu and the GeoLibre tool suite.
 - **Shipping to every platform**: the Apple developer account, code signing and notarization
   behind the macOS app, the Microsoft Store listing, and building the Windows and Linux
   [packages](installation.md) and the [Python package](python.md), which the project pays for
   whether or not anyone sponsors it.
-- **Hosting**: [rustgis.app](https://rustgis.app), the [web app](https://web.rustgis.app), the
-  [plugin registry](https://plugins.rustgis.app), the
-  [download mirror](https://downloads.rustgis.app) and the sample data and fonts at
-  assets.rustgis.app.
+- **Hosting**: [gis.rfex.app](https://gis.rfex.app), the [web app](https://gis.rfex.app), the
+  [plugin registry](https://gis.rfex.app/plugins), the
+  [download mirror](https://github.com/rfex-one/rfex-gis-ce/releases) and the sample data and fonts at
+  gis.rfex.app.
 - **Documentation**: the [User Guide](user-guide/index.md) and examples that make the app usable
   without training.
 - **Support**: triaging issues, answering questions and reviewing community pull requests.
@@ -41,16 +41,16 @@ Both go to [Qiusheng Wu](https://github.com/giswqs), the maintainer of RustGIS a
 ## Sponsoring as an organization
 
 If your team depends on RustGIS and you would like to discuss a larger or invoiced sponsorship,
-please [open an issue](https://github.com/opengeos/RustGIS/issues/new/choose) to get in touch.
+please [open an issue](https://github.com/rfex-one/rfex-gis-ce/issues/new/choose) to get in touch.
 Grant-funded and institutional support is welcome too.
 
 ## Other ways to support RustGIS
 
 Sponsorship is not the only currency, and none of these cost anything:
 
-- **Star and share**: [star the repository](https://github.com/opengeos/RustGIS) and tell
+- **Star and share**: [star the repository](https://github.com/rfex-one/rfex-gis-ce) and tell
   colleagues who are looking for a fast, open-source GIS.
-- **Report bugs well**: a reproducible [issue](https://github.com/opengeos/RustGIS/issues) is
+- **Report bugs well**: a reproducible [issue](https://github.com/rfex-one/rfex-gis-ce/issues) is
   worth a great deal.
 - **Contribute code or plugins**: see [Contributing](contributing.md) and
   [Plugins](plugins.md#writing-a-plugin).

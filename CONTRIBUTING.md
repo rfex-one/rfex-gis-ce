@@ -13,7 +13,7 @@ something on the roadmap (or not on it) interests you, propose it and open a pul
 ## How to contribute a feature
 
 1. **Check for an existing issue.** Search the
-   [issues](https://github.com/opengeos/RustGIS/issues) and the roadmap. If there is an issue,
+   [issues](https://github.com/rfex-one/rfex-gis-ce/issues) and the roadmap. If there is an issue,
    comment on it to say you're taking it.
 2. **Write a short proposal** if there is no issue. It covers:
    - the problem or workflow it serves;
@@ -23,7 +23,7 @@ something on the roadmap (or not on it) interests you, propose it and open a pul
    - how you will test it.
 
    Put it in an issue with the
-   [feature request](https://github.com/opengeos/RustGIS/issues/new?template=feature_request.yml)
+   [feature request](https://github.com/rfex-one/rfex-gis-ce/issues/new?template=feature_request.yml)
    form, or in the description of a draft pull request. For changes that need coordination (see
    below) use an issue and wait for a maintainer's reply; otherwise either works.
 3. **Open a pull request.** Draft pull requests are welcome early, to get feedback on the
@@ -56,7 +56,7 @@ updates that file in the same change.
 ## AI-assisted contributions
 
 Code written with AI tools is welcome, from anyone, whatever their programming experience
-([#203](https://github.com/opengeos/RustGIS/discussions/203)). A contribution is judged by its
+([#203](https://github.com/rfex-one/rfex-gis-ce/discussions/203)). A contribution is judged by its
 quality, not by who or what wrote it.
 
 Whoever opens a pull request is responsible for it, however it was written:

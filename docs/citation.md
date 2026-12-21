@@ -38,9 +38,9 @@ To cite a specific version instead, open the
 
 ## Citation metadata file
 
-The repository ships a [`CITATION.cff`](https://github.com/opengeos/RustGIS/blob/main/CITATION.cff)
+The repository ships a [`CITATION.cff`](https://github.com/rfex-one/rfex-gis-ce/blob/main/CITATION.cff)
 file, so you can also use GitHub's **"Cite this repository"** button (in the sidebar of the
-[repository page](https://github.com/opengeos/RustGIS)) to copy a ready-made APA or BibTeX entry.
+[repository page](https://github.com/rfex-one/rfex-gis-ce)) to copy a ready-made APA or BibTeX entry.
 Reference managers such as Zotero and tools like
 [`cffconvert`](https://github.com/citation-file-format/cffconvert) read the same file.
 

@@ -30,7 +30,7 @@ class Map(anywidget.AnyWidget, _Embedded):
         data: Files to add as layers.
         height: The widget's height, as CSS (``"800px"``).
         lang: The interface language (``"de"``, ``"ja"``, ...); the browser's when left out.
-        url: The web app to show; ``RUSTGIS_WEB_URL`` or https://web.rustgis.app when left out.
+        url: The web app to show; ``RUSTGIS_WEB_URL`` or https://gis.rfex.app when left out.
         **kwargs: Passed on to ``anywidget.AnyWidget``.
 
     Example:

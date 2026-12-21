@@ -63,7 +63,7 @@ or `{"by": 10}`), `map.resetNorth` faces north and looks straight down, and `map
 back about the centre of view, so the horizon comes into sight past the curve of the Earth.
 
 <figure markdown="span">
-  ![Countries extruded by population on a map tilted 55° and turned 20°, lit and shaded, with labels on their roofs](https://assets.rustgis.app/images/extrusion.webp)
+  ![Countries extruded by population on a map tilted 55° and turned 20°, lit and shaded, with labels on their roofs](https://gis.rfex.app/images/extrusion.webp)
   <figcaption>Countries extruded by population on a map tilted 55°.</figcaption>
 </figure>
 
@@ -82,7 +82,7 @@ maps; a flat (untilted) view, the globe and other projections stay flat, extrude
 not lifted onto the relief yet, and identify and selection still pick on the flat ground.
 
 <figure markdown="span">
-  ![Mount Rainier in USGS imagery draped over Terrarium elevation tiles, tilted 65°](https://assets.rustgis.app/images/terrain.webp)
+  ![Mount Rainier in USGS imagery draped over Terrarium elevation tiles, tilted 65°](https://gis.rfex.app/images/terrain.webp)
   <figcaption>Mount Rainier: USGS imagery draped over Terrarium elevation tiles.</figcaption>
 </figure>
 
@@ -225,7 +225,7 @@ place names there. On the desktop, its optional `url` selects another Valhalla s
 ## Basemaps
 
 <figure markdown="span">
-  ![A MapLibre style from OpenFreeMap drawn over Paris, with the Basemap gallery listing the built-in basemaps and the web tile layer](https://assets.rustgis.app/images/tiles.webp)
+  ![A MapLibre style from OpenFreeMap drawn over Paris, with the Basemap gallery listing the built-in basemaps and the web tile layer](https://gis.rfex.app/images/tiles.webp)
   <figcaption>An OpenFreeMap MapLibre style over Paris, and the Basemap gallery.</figcaption>
 </figure>
 
@@ -286,7 +286,7 @@ that already shows then takes it off). Toggling the checkbox keeps the gallery o
 choose a basemap; choosing one closes it. For many
 more (OpenStreetMap, Esri, NASA and others), follow **Install the Basemaps plugin** under them,
 which opens the Plugin Manager at the
-[Basemaps plugin](https://plugins.rustgis.app/catalog/basemaps/); it adds a tab of public
+[Basemaps plugin](https://gis.rfex.app/plugins/catalog/basemaps/); it adds a tab of public
 basemaps. Add any other with **Add Tile Layer…** at the bottom of the Basemap gallery.
 The gallery lists the map's tile layers: show or hide them, change their opacity and order, or
 remove them. The Layers pane lists them too, at their place in the drawing order: a basemap
@@ -352,7 +352,7 @@ rustgis-cli run --cmd 'service.add={"url":"https://wms.geo.admin.ch/","layer":"c
 ### Other worlds
 
 <figure markdown="span">
-  ![Mars on the 3D globe, on the Viking mosaic, with Valles Marineris across the middle](https://assets.rustgis.app/images/mars-globe.webp)
+  ![Mars on the 3D globe, on the Viking mosaic, with Valles Marineris across the middle](https://gis.rfex.app/images/mars-globe.webp)
   <figcaption>Mars on the globe, on the Viking mosaic: Valles Marineris crosses the middle.</figcaption>
 </figure>
 
@@ -378,7 +378,7 @@ adds what browsers need, reprojects the USGS mosaics and caches the tiles. From 
 taking other bodies' basemaps off) and `map.bodies`.
 
 <figure markdown="span">
-  ![The Moon's near side on the LOLA hillshaded albedo basemap, its maria dark among the cratered highlands](https://assets.rustgis.app/images/moon.webp)
+  ![The Moon's near side on the LOLA hillshaded albedo basemap, its maria dark among the cratered highlands](https://gis.rfex.app/images/moon.webp)
   <figcaption>The Moon's near side on LOLA's hillshaded albedo.</figcaption>
 </figure>
 
@@ -452,7 +452,7 @@ World, Sphere and Africa Sinusoidal (`ESRI:54008`, `53008`, `102011`) can be the
 ## Globe
 
 <figure markdown="span">
-  ![The World Atlas on the 3D globe, with the View tab open](https://assets.rustgis.app/images/globe.webp)
+  ![The World Atlas on the 3D globe, with the View tab open](https://gis.rfex.app/images/globe.webp)
   <figcaption>The World Atlas on the 3D globe.</figcaption>
 </figure>
 
@@ -476,7 +476,7 @@ suits a light page (on the Midnight basemap the space stays dark).
 ## View effects
 
 <figure markdown="span">
-  ![Dark mode over Europe on the Midnight basemap, with the View tab open](https://assets.rustgis.app/images/dark.webp)
+  ![Dark mode over Europe on the Midnight basemap, with the View tab open](https://gis.rfex.app/images/dark.webp)
   <figcaption>Dark mode on the Midnight basemap.</figcaption>
 </figure>
 

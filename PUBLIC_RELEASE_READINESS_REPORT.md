@@ -3,7 +3,7 @@
 - **Generated (UTC):** `2026-12-20T18:30:32Z`
 - **Repository Visibility Target:** **`PRIVATE` FIRST** (Flip to Public ONLY after founder sign-off)
 - **Audited File Count:** `936`
-- **7-Gate Firewall Verdict:** **PASS (READY FOR PRIVATE REVIEW -> FOUNDER PUBLIC SIGN-OFF)**
+- **7-Gate Firewall Status:** **PASS (READY FOR PRIVATE REVIEW -> FOUNDER PUBLIC SIGN-OFF)**
 
 ## 7-Gate Sanitization Checklist
 - [x] Gate 1: Zero build bloat (`target/`, `node_modules/`, `.gradle/`, `build/intermediates/`)

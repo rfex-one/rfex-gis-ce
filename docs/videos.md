@@ -36,4 +36,4 @@ The channel also covers GeoLibre, GeoAI, DuckDB and geospatial Python more broad
 - [GeoAI playlist](https://www.youtube.com/playlist?list=PLAxJ4-o7ZoPcvENqwaPa_QwbbkZ5sctZE)
 
 Have a workflow you would like covered? Open a
-[discussion](https://github.com/opengeos/RustGIS/discussions) and suggest it.
+[discussion](https://github.com/rfex-one/rfex-gis-ce/discussions) and suggest it.

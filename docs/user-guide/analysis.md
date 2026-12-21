@@ -38,7 +38,7 @@ Hiding the column the rows are sorted by clears the sort. The order and hidden c
 per table until another project is opened, and are not saved in the project.
 
 <figure markdown="span">
-  ![The attribute table docked under the map: the 14 African countries of more than 30 million people, selected by attributes, highlighted on the map and in the table](https://assets.rustgis.app/images/attribute-table.webp)
+  ![The attribute table docked under the map: the 14 African countries of more than 30 million people, selected by attributes, highlighted on the map and in the table](https://gis.rfex.app/images/attribute-table.webp)
   <figcaption>The attribute table, with a selection highlighted on the map and in the table.</figcaption>
 </figure>
 
@@ -56,7 +56,7 @@ gdp_md IS NULL
 ## Geoprocessing tools
 
 <figure markdown="span">
-  ![The Analyze tab's tool gallery and the Tools pane with Buffer open; 300 km dissolved buffers around African cities](https://assets.rustgis.app/images/buffer-history.webp)
+  ![The Analyze tab's tool gallery and the Tools pane with Buffer open; 300 km dissolved buffers around African cities](https://gis.rfex.app/images/buffer-history.webp)
   <figcaption>The Analyze tab's tool gallery and the Tools pane running Buffer.</figcaption>
 </figure>
 
@@ -882,7 +882,7 @@ gp.run={"tool":"tabulateIntersection","params":{"zones":"counties","zoneFields":
 ```
 
 <figure markdown="span">
-  ![Tissot's indicatrix on the Robinson projection: circles of 800 km every 30°, stretched and sheared toward the poles](https://assets.rustgis.app/images/tissot.webp)
+  ![Tissot's indicatrix on the Robinson projection: circles of 800 km every 30°, stretched and sheared toward the poles](https://gis.rfex.app/images/tissot.webp)
   <figcaption>Tissot's indicatrix on Robinson: equal circles, stretched and sheared by the projection.</figcaption>
 </figure>
 
@@ -1274,7 +1274,7 @@ itself, and accepting keeps that quote. Pasting adds nothing.
 ## ModelBuilder
 
 <figure markdown="span">
-  ![ModelBuilder after a run: Cities buffered by 300 km clip the Rivers into "Rivers near cities", and Countries are dissolved by continent; every node is ticked and the results are on the map](https://assets.rustgis.app/images/modelbuilder.webp)
+  ![ModelBuilder after a run: Cities buffered by 300 km clip the Rivers into "Rivers near cities", and Countries are dissolved by continent; every node is ticked and the results are on the map](https://gis.rfex.app/images/modelbuilder.webp)
   <figcaption>A model after its run: each node is ticked, and its outputs are layers on the map.</figcaption>
 </figure>
 

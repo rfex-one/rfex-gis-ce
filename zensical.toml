@@ -2,9 +2,9 @@
 site_name = "RustGIS"
 site_description = "A fast, free and open-source GIS in pure Rust for mapping, analyzing and sharing geospatial data, on the desktop and in the browser"
 site_author = "opengeos"
-site_url = "https://rustgis.app"
-repo_url = "https://github.com/opengeos/RustGIS"
-repo_name = "opengeos/RustGIS"
+site_url = "https://gis.rfex.app"
+repo_url = "https://github.com/rfex-one/rfex-gis-ce"
+repo_name = "rfex-one/rfex-gis-ce"
 copyright = "Copyright &copy; 2026 Qiusheng Wu"
 extra_css = ["stylesheets/extra.css"]
 
@@ -13,7 +13,7 @@ nav = [
   { "Installation" = "installation.md" },
   { "Getting Started" = "getting-started.md" },
   { "Video Tutorials" = "videos.md" },
-  { "Web App" = "https://web.rustgis.app" },
+  { "Web App" = "https://gis.rfex.app" },
   { "User Guide" = [
     "user-guide/index.md",
     "user-guide/data.md",
@@ -49,12 +49,12 @@ nav = [
   { "How to Cite" = "citation.md" },
   { "Sponsor" = "sponsor.md" },
   { "Privacy" = "privacy.md" },
-  { "Report Issues" = "https://github.com/opengeos/RustGIS/issues" },
+  { "Report Issues" = "https://github.com/rfex-one/rfex-gis-ce/issues" },
 ]
 
 [project.theme]
-logo = "https://assets.rustgis.app/images/logo.svg"
-favicon = "https://assets.rustgis.app/images/favicon.png"
+logo = "/logo.svg"
+favicon = "/favicon.svg"
 features = [
   "content.code.copy",
   "navigation.indexes",
@@ -99,7 +99,7 @@ permalink = true
 
 [[project.extra.social]]
 icon = "fontawesome/brands/github"
-link = "https://github.com/opengeos/RustGIS"
+link = "https://github.com/rfex-one/rfex-gis-ce"
 name = "RustGIS on GitHub"
 
 [[project.extra.social]]

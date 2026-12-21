@@ -4,7 +4,7 @@ This page lists the data formats RustGIS reads and writes, how to add each one, 
 limits. [Data](data.md) covers adding data, large files and rasters in more detail; [Maps and
 Basemaps](maps.md#basemaps) covers web tile layers.
 
-Most native readers work in the desktop app and the [web app](https://web.rustgis.app).
+Most native readers work in the desktop app and the [web app](https://gis.rfex.app).
 Formats read through external GDAL or DuckDB programs need the desktop app or `rustgis-cli`;
 they aren't available in the web app. Database connections and folder-based File Geodatabases
 are desktop-only too. Browser files are uploaded rather than opened by path; GeoPackages use a
@@ -476,7 +476,7 @@ A secured ArcGIS service answers error 499, "Token Required". There are two ways
   `http://127.0.0.1:7290/arcgis/callback` for the desktop app and the command line (give
   `"port"` to `arcgis.signIn` for another port, and register that address instead), and
   `oauth-callback.html` next to the web app's page for the browser (for example
-  `https://web.rustgis.app/oauth-callback.html`), where the sign-in opens in a pop-up window.
+  `https://gis.rfex.app/oauth-callback.html`), where the sign-in opens in a pop-up window.
   ArcGIS accepts only an address the app registers, port and path included. The portal and
   client ID are remembered; the session is not.
 - **A token with the address**: a service address given with `?token=…` (from the portal, or

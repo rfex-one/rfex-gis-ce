@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.version.1.12.0.schema.json
-# Reference copy of the manifests in microsoft/winget-pkgs (manifests/o/OpenGeos/RustGIS).
+# Reference copy of the manifests in microsoft/winget-pkgs (manifests/o/RFeX/GIS).
 # The Package managers workflow submits each new version with winget-releaser; see README.md.
 PackageIdentifier: RFeX.GIS.CE
 PackageVersion: 0.1.0

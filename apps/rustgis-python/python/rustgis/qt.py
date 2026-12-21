@@ -111,7 +111,7 @@ class MapWidget(QWidget, _Embedded):
         sample: Open the World Atlas sample project.
         data: Files to add as layers.
         lang: The interface language (``"de"``, ``"ja"``, ...); the system's when left out.
-        url: The web app to show; ``RUSTGIS_WEB_URL`` or https://web.rustgis.app when left out.
+        url: The web app to show; ``RUSTGIS_WEB_URL`` or https://gis.rfex.app when left out.
         parent: The parent widget.
 
     Example:

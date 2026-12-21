@@ -11,20 +11,20 @@ For RustGIS beside QGIS, ArcGIS Pro and ArcGIS Online as well, see the
     GeoLibre 3.4 as described in [its documentation](https://geolibre.app), not every
     plugin either one can load. Both projects move quickly, so details here age fast. Found
     something wrong or out of date? Please
-    [open an issue](https://github.com/opengeos/RustGIS/issues).
+    [open an issue](https://github.com/rfex-one/rfex-gis-ce/issues).
 
 ## The short answer
 
 GeoLibre and RustGIS serve similar purposes, but take different approaches and suit different
 workflows. Neither is meant to replace the other
-([discussion #951](https://github.com/opengeos/RustGIS/discussions/951)).
+([discussion #951](https://github.com/rfex-one/rfex-gis-ce/discussions/951)).
 
 **GeoLibre is web and mobile first.** It is built with web technology (Tauri, React,
 MapLibre GL JS, DuckDB-WASM, deck.gl) and runs in a browser tab with nothing installed, as a
 desktop app, and as native Android and iOS apps. Its strengths are access from anywhere,
 cloud-native data, interactive visualization and sharing. GeoLibre is mature, with a broad
 set of features; as its maintainer put it in
-[discussion #951](https://github.com/opengeos/RustGIS/discussions/951), its development now
+[discussion #951](https://github.com/rfex-one/rfex-gis-ce/discussions/951), its development now
 centres on stability, performance and usability.
 
 **RustGIS is desktop first, built for automation and AI agents.** It is a single program written

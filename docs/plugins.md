@@ -5,7 +5,7 @@ Plugins add commands, geoprocessing tools and assistant skills to RustGIS. A plu
 in the desktop app, on the command line and in the web app. [Process plugins](#process-plugins)
 run a local program instead and need the desktop app or command line.
 
-Browse the [plugin catalog](https://plugins.rustgis.app/catalog/).
+Browse the [plugin catalog](https://gis.rfex.app/plugins/catalog/).
 [opengeos/rustgis-plugins](https://github.com/opengeos/rustgis-plugins) holds the registry,
 blocklist and [`rustgis-plugin` SDK](https://github.com/opengeos/rustgis-plugins/tree/main/sdk),
 not plugin source. Plugin sources live in their own repositories; start one from the
@@ -107,7 +107,7 @@ Start from the [Rust WebAssembly template](https://github.com/opengeos/rustgis-p
 or the [Rust](https://github.com/opengeos/rustgis-rust-process-plugin-template) or
 [Python](https://github.com/opengeos/rustgis-python-plugin-template) template for a
 [process plugin](#process-plugins), and read the
-[official plugins](https://official-plugins.rustgis.app) for examples, such as
+[official plugins](https://official-gis.rfex.app/plugins) for examples, such as
 [Hello RustGIS](https://github.com/opengeos/rustgis-official-plugins/tree/main/plugins/hello).
 A WebAssembly plugin uses the `rustgis-plugin` SDK crate:
 
@@ -759,7 +759,7 @@ installs from a file in the desktop app, on the command line and in the web app:
    [Rust WebAssembly](https://github.com/opengeos/rustgis-plugin-template),
    [Rust process](https://github.com/opengeos/rustgis-rust-process-plugin-template) or
    [Python process](https://github.com/opengeos/rustgis-python-plugin-template) template. See
-   [Write a plugin](https://plugins.rustgis.app/develop/).
+   [Write a plugin](https://gis.rfex.app/plugins/develop/).
 2. Release it: the templates' **Release** workflow attaches the `.rgplugin` and its registry
    entry to a GitHub release.
 3. Open a pull request on
@@ -774,13 +774,13 @@ installs from a file in the desktop app, on the command line and in the web app:
 4. CI downloads the package, checks its hash, validates its manifest and module (or a process
    plugin's files), and runs it in RustGIS. A maintainer reviews it before merging.
 5. Once merged, the registry lists the plugin and serves its package at
-   `https://packages.rustgis.app/<id>/<id>-<version>.rgplugin`. Published packages never change,
+   `https://packages.gis.rfex.app/<id>/<id>-<version>.rgplugin`. Published packages never change,
    and every version stays available. To update, release a new version and submit a pull
    request updating the entry's `source.url` and `source.sha256`.
 
 Pull requests get a preview with an **Open in RustGIS** link; process plugins must be tried
 in the desktop app instead. The nightly workflow runs every published plugin in the latest
-RustGIS. See the registry's [publishing instructions](https://plugins.rustgis.app/registry/)
+RustGIS. See the registry's [publishing instructions](https://gis.rfex.app/plugins/registry/)
 for details.
 
 The file you submit is only a pointer to the release. The registry build turns it into the

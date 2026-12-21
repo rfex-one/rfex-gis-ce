@@ -10,12 +10,12 @@ in a browser tab through WebAssembly.
 
 !!! note "How to read this"
     Comparisons like this age quickly and are written by an interested party. The RustGIS
-    column reflects what ships in the [current source](https://github.com/opengeos/RustGIS)
+    column reflects what ships in the [current source](https://github.com/rfex-one/rfex-gis-ce)
     as of **October 2026**; the other columns describe each product's mainstream,
     out-of-the-box behaviour, not what is reachable with every add-on or plugin. The GeoLibre,
     QGIS and ArcGIS columns draw on [GeoLibre's own comparison](https://geolibre.app/comparison/),
     where those products are described in more depth. Found something wrong or out of date?
-    Please [open an issue](https://github.com/opengeos/RustGIS/issues).
+    Please [open an issue](https://github.com/rfex-one/rfex-gis-ce/issues).
 
 Coming from QGIS? [RustGIS and QGIS](qgis.md) goes deeper: the pros and cons of each, how QGIS
 concepts map onto RustGIS, and how to use the two together. Deciding between RustGIS and its
@@ -152,7 +152,7 @@ Stated plainly, so the tables above are worth trusting:
 - **Python.** The [`rustgis` package](../python.md) runs commands headlessly, but there is no
   Python console inside the app. Python process plugins are supported on desktop and CLI, without a sandbox.
 - **Maturity.** RustGIS is young. Many features are first versions; see the
-  [roadmap](https://github.com/opengeos/RustGIS/blob/main/ROADMAP.md).
+  [roadmap](https://github.com/rfex-one/rfex-gis-ce/blob/main/ROADMAP.md).
 
 ## See also
 

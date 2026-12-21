@@ -1,9 +1,9 @@
 # rustgis
 
 [![PyPI](https://img.shields.io/pypi/v/rustgis.svg)](https://pypi.org/project/rustgis/)
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/opengeos/RustGIS/blob/main/apps/rustgis-python/examples/getting-started.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rfex-one/rfex-gis-ce/blob/main/apps/rustgis-python/examples/getting-started.ipynb)
 
-Python bindings to [RustGIS](https://rustgis.app), a fast, free and open-source GIS in pure Rust.
+Python bindings to [RustGIS](https://gis.rfex.app), a fast, free and open-source GIS in pure Rust.
 The RustGIS engine runs inside Python, headless: open data and projects, run any of RustGIS's
 commands and over 1,000 geoprocessing tools, style layers, render maps and save projects the
 desktop app opens as they are.
@@ -54,7 +54,7 @@ app.exec()
 
 Every action in RustGIS is a command with an id, the same ids the ribbon, `rustgis-cli` and the
 AI Assistant use: `Session.commands()` lists them with their parameters, `Session.describe(id)`
-shows one, and `Session.run` runs any of them. See the [Python guide](https://rustgis.app/python/) and the
-[getting-started notebook](https://github.com/opengeos/RustGIS/blob/main/apps/rustgis-python/examples/getting-started.ipynb).
+shows one, and `Session.run` runs any of them. See the [Python guide](https://github.com/rfex-one/rfex-gis-ce/blob/main/docs/python.md) and the
+[getting-started notebook](https://github.com/rfex-one/rfex-gis-ce/blob/main/apps/rustgis-python/examples/getting-started.ipynb).
 
 Licensed under Apache-2.0.

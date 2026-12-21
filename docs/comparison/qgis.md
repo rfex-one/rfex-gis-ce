@@ -9,7 +9,7 @@ together. For RustGIS beside GeoLibre, ArcGIS Pro and ArcGIS Online as well, see
     This page is written by the RustGIS project, so read it with that in mind. It reflects
     RustGIS as of **October 2026** and QGIS's out-of-the-box behaviour, not everything
     reachable through its plugins. Found something wrong or out of date? Please
-    [open an issue](https://github.com/opengeos/RustGIS/issues).
+    [open an issue](https://github.com/rfex-one/rfex-gis-ce/issues).
 
 ## The short answer
 
@@ -34,12 +34,12 @@ licence, and the two read and write the same open formats.
 The same World Atlas data, styled the same way, in each app.
 
 <figure markdown="span">
-  [![RustGIS with the World Atlas on the globe: the ribbon, the Layers pane and the AI Assistant](https://assets.rustgis.app/images/hero.webp)](https://assets.rustgis.app/images/hero.webp){ target="_blank" rel="noopener" title="Open the full-size image" }
+  [![RustGIS with the World Atlas on the globe: the ribbon, the Layers pane and the AI Assistant](https://gis.rfex.app/images/hero.webp)](https://gis.rfex.app/images/hero.webp){ target="_blank" rel="noopener" title="Open the full-size image" }
   <figcaption>RustGIS: the ribbon, the Layers pane and the AI Assistant.</figcaption>
 </figure>
 
 <figure markdown="span">
-  [![QGIS with the same World Atlas data on an orthographic globe: toolbars, the Browser and Layers panels](https://assets.rustgis.app/images/qgis-world-atlas.webp)](https://assets.rustgis.app/images/qgis-world-atlas.webp){ target="_blank" rel="noopener" title="Open the full-size image" }
+  [![QGIS with the same World Atlas data on an orthographic globe: toolbars, the Browser and Layers panels](https://gis.rfex.app/images/qgis-world-atlas.webp)](https://gis.rfex.app/images/qgis-world-atlas.webp){ target="_blank" rel="noopener" title="Open the full-size image" }
   <figcaption>QGIS with the same data and styling: toolbars and the Browser and Layers panels.</figcaption>
 </figure>
 
@@ -52,7 +52,7 @@ The same World Atlas data, styled the same way, in each app.
   See
   [Installation](../installation.md).
 - **In the browser.** The WebAssembly app runs at
-  [web.rustgis.app](https://web.rustgis.app): add files, style them, load the optional
+  [gis.rfex.app](https://gis.rfex.app): add files, style them, load the optional
   1,000+ GeoLibre/Whitebox suite, build layouts and export. Live database connections and
   external programs are desktop only, and GeoPackage export is not available on web.
   You can serve the static build yourself. QGIS has no official browser version;
@@ -134,7 +134,7 @@ The same World Atlas data, styled the same way, in each app.
 - **Maturity and community.** QGIS has two decades of releases, a long-term-release cycle,
   translated documentation, courses, books, user groups and commercial support. RustGIS
   released its first version in 2026; many features are first versions and some workflows will
-  have gaps. See the [roadmap](https://github.com/opengeos/RustGIS/blob/main/ROADMAP.md).
+  have gaps. See the [roadmap](https://github.com/rfex-one/rfex-gis-ce/blob/main/ROADMAP.md).
 
 ## Side by side
 

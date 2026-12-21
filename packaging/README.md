@@ -2,7 +2,7 @@
 
 `package.sh` builds the release files for one platform (see its header); the Release workflow
 runs it on every platform and attaches the files to the GitHub Release. `downloads/` is the
-[downloads.rustgis.app](https://downloads.rustgis.app) site. `docker/` holds the nginx
+[github.com/rfex-one/rfex-gis-ce/releases](https://github.com/rfex-one/rfex-gis-ce/releases) site. `docker/` holds the nginx
 configuration of the `Dockerfile` at the repository root, which builds the web app into an image
 to host yourself (see [Installation](../docs/installation.md#self-host-the-web-app-with-docker)),
 and `cli.Dockerfile`, the command line's image. `.github/workflows/docker.yml` publishes both to
@@ -18,10 +18,10 @@ with its tag.
 
 | Channel | Package | Install | Secret |
 | --- | --- | --- | --- |
-| Homebrew tap [opengeos/homebrew-rustgis](https://github.com/opengeos/homebrew-rustgis) | cask `rustgis` (the DMGs), formula `rustgis-cli` (macOS and Linux) | `brew install --cask opengeos/rustgis/rustgis` | `HOMEBREW_TAP_DEPLOY_KEY` |
+| Homebrew tap [rfex-one/homebrew-rfex](https://github.com/rfex-one/homebrew-rfex) | cask `rustgis` (the DMGs), formula `rustgis-cli` (macOS and Linux) | `brew install --cask opengeos/rustgis/rustgis` | `HOMEBREW_TAP_DEPLOY_KEY` |
 | [AUR](https://aur.archlinux.org/packages/rustgis-bin) | `rustgis-bin` (the .deb files, x86_64 and aarch64) | `yay -S rustgis-bin` | `AUR_SSH_PRIVATE_KEY` |
 | [Fedora COPR](https://copr.fedorainfracloud.org/coprs/giswqs/rustgis/) | `rustgis` (the .rpm files plus AppStream metainfo) | `sudo dnf copr enable giswqs/rustgis && sudo dnf install rustgis` | `COPR_CONFIG` |
-| [winget](https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenGeos/RustGIS) | `OpenGeos.RustGIS` (setup.exe per user, .msi per machine) | `winget install OpenGeos.RustGIS` | `WINGET_TOKEN` |
+| [winget](https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/RFeX/GIS) | `RFeX.GIS.CE` (setup.exe per user, .msi per machine) | `winget install RFeX.GIS.CE` | `WINGET_TOKEN` |
 
 Each folder has the script that writes the package for a version:
 
@@ -37,7 +37,7 @@ Each folder has the script that writes the package for a version:
 ### Trying a package locally
 
 ```sh
-gh release download v0.1.0 -R opengeos/RustGIS -p SHA256SUMS
+gh release download v0.1.0 -R rfex-one/rfex-gis-ce -p SHA256SUMS
 packaging/aur/render.sh 0.1.0 SHA256SUMS > /tmp/aur/PKGBUILD && (cd /tmp/aur && makepkg -si)
 packaging/copr/render.sh 0.1.0 2026-10-12 /tmp/copr     # then rpmbuild -bs in Fedora
 packaging/homebrew/render.sh 0.1.0 SHA256SUMS /tmp/tap && brew style /tmp/tap/Casks/rustgis.rb

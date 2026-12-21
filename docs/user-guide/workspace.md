@@ -41,7 +41,7 @@ shared addresses when a service uses names outside the recognized saved-credenti
 The open session keeps its credentials, but a saved workflow or protected source may
 need them again when reopened. User notes, feature data and opaque content are preserved.
 Review addresses and preserved content before sharing a file; see
-[Sharing projects and generated items](https://github.com/opengeos/RustGIS/blob/main/SECURITY.md#sharing-projects-and-generated-items)
+[Sharing projects and generated items](https://github.com/rfex-one/rfex-gis-ce/blob/main/SECURITY.md#sharing-projects-and-generated-items)
 for the supported scope.
 A cloud-optimised GeoTIFF's look in its address (`#bands=…`, `#range=…`, `#dequantize=aef`, a data
 cube's fixed range too) is saved; any other `#` part isn't.
@@ -420,7 +420,7 @@ duplication and nudging have their own [layout shortcuts](layouts.md#layouts).
 - **Time Slider** (View › Time) shows data through time, in a timeline docked under the map.
 
     <figure markdown="span">
-      ![The Time Slider under the map at 2018, showing a layer of dated events cumulatively, with a bar for each year](https://assets.rustgis.app/images/time-slider.webp)
+      ![The Time Slider under the map at 2018, showing a layer of dated events cumulatively, with a bar for each year](https://gis.rfex.app/images/time-slider.webp)
       <figcaption>The Time Slider in cumulative mode: every event up to 2018 is drawn.</figcaption>
     </figure>
 
@@ -468,7 +468,7 @@ duplication and nudging have their own [layout shortcuts](layouts.md#layouts).
   buttons. Settings and Help always remain visible. **Help** opens the user guide and the
   **Diagnostic Monitor** (frame rate, draw time, data size).
 - **Plugins**: **Plugins › Plugin Manager** installs, updates and removes [plugins](../plugins.md)
-  from the registry at [plugins.rustgis.app](https://plugins.rustgis.app) or from a file.
+  from the registry at [gis.rfex.app/plugins](https://gis.rfex.app/plugins) or from a file.
 - **Language**: **Settings › Language** switches the interface among
   [20 languages](../i18n.md) and chooses the [worldview](maps.md#worldview) of the built-in
   borders.

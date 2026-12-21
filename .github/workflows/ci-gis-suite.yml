@@ -1,19 +1,20 @@
-name: RFeX-GIS Suite CI (Zero-GDAL Rust Geometry + SBOM cargo-deny + Governance)
+name: RFeX GIS CE CI (Rust Geometry + SBOM cargo-deny + Public Hygiene)
 on: [push, pull_request]
 permissions:
   contents: read
 jobs:
-  governance-gate:
+  public-hygiene-gate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Validate Rules & Skills
-        run: python .agents/skills/writing-skills/scripts/validate_skill.py --all --check-rules
-      - name: Run V8.0 360 Forensic & Security Audit
-        run: python .agents/skills/rfex-forensic-and-sbom-audit/scripts/run_360_audit.py --root .
+      - name: Verify Zero Internal AI Files or Upstream Telemetry Leaks
+        run: |
+          test ! -d .agents
+          test ! -f MASTER_MEMORY.md
+          test ! -f CLAUDE.md
+          test ! -f GEMINI.md
+          ! grep -rn "Google Analytics" docs/ apps/
+          ! grep -rn "rustgis\.app" docs/ apps/rustgis-web/ packaging/downloads/
 
   rust-gis-and-sbom:
     runs-on: ubuntu-latest
@@ -24,5 +25,5 @@ jobs:
       - uses: EmbarkStudios/cargo-deny-action@v2
         with:
           command: check licenses bans sources
-      - name: Run Zero-GDAL RustGIS Geometry & Geodesics Tests (60 tests)
+      - name: Run RustGIS Geometry & Geodesics Tests (60 tests)
         run: cargo test -p rustgis-geom
