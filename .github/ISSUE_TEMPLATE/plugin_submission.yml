@@ -1,0 +1,32 @@
+name: Submit Community Python RF Plugin / Add-In
+description: Propose a new MIT/Apache-2.0 permissive Python RF tool, Legend Pack, or SQL Audit Pack.
+title: "[Plugin] "
+labels: ["community-plugin", "permissive-license"]
+body:
+  - type: input
+    id: plugin_name
+    attributes:
+      label: Plugin Name & Capability
+      placeholder: "e.g. Timing Advance Overshooter Analyzer (python-tool)"
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: License (Permissive Open Source Only)
+      options:
+        - MIT
+        - Apache-2.0
+        - BSD-3-Clause
+        - CC0-1.0
+    validations:
+      required: true
+  - type: checkboxes
+    id: license_check
+    attributes:
+      label: Permissive License Compliance Verification
+      options:
+        - label: Zero GPL / AGPL / LGPL dependencies and zero PyQt / qgis.core imports.
+          required: true
+        - label: Zero real operator cell files, credentials, or confidential customer data included.
+          required: true

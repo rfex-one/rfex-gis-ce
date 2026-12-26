@@ -1,0 +1,28 @@
+{
+  "schema": "rfex-addin/1.0",
+  "id": "rfex-community-5g-rsrp-legend",
+  "name": "5G NR High-Contrast SS-RSRP Legend Pack",
+  "version": "1.0.0",
+  "author": "RFeX Community SDK",
+  "license": "MIT",
+  "capability": "legend-pack",
+  "description": "Adds a 6-bin 3GPP 5G NR SS-RSRP high-contrast color legend (-65 to -120 dBm) ready for outdoor macro and indoor floorplan maps.",
+  "homepage": "https://rfex.app/gis",
+  "legend": {
+    "id": "community_5g_ss_rsrp",
+    "name": "5G NR SS-RSRP High-Contrast (Community)",
+    "field": "power_dbm",
+    "mode": "ranges",
+    "legendTitle": "5G NR SS-RSRP (dBm)",
+    "legendSubtitle": "3GPP TS 38.215 Community Pack",
+    "paletteName": "RF RSRP Standard",
+    "bins": [
+      { "id": "b0", "label": "Excellent (>= -75 dBm)", "min": -75, "max": 0, "color": "#1d4ed8", "visible": true },
+      { "id": "b1", "label": "Strong (-85 to -75 dBm)", "min": -85, "max": -75, "color": "#06b6d4", "visible": true },
+      { "id": "b2", "label": "Good (-95 to -85 dBm)", "min": -95, "max": -85, "color": "#22c55e", "visible": true },
+      { "id": "b3", "label": "Fair (-105 to -95 dBm)", "min": -105, "max": -95, "color": "#facc15", "visible": true },
+      { "id": "b4", "label": "Weak (-115 to -105 dBm)", "min": -115, "max": -105, "color": "#f97316", "visible": true },
+      { "id": "b5", "label": "Poor (< -115 dBm)", "min": -140, "max": -115, "color": "#dc2626", "visible": true }
+    ]
+  }
+}

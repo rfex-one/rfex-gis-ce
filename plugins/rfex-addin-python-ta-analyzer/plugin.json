@@ -1,0 +1,49 @@
+{
+  "schema": "rfex-addin/1.1",
+  "id": "rfex-community-python-ta-analyzer",
+  "name": "Timing Advance (TA) & Overshooter Footprint Analyzer",
+  "version": "1.1.0",
+  "author": "RFeX Community SDK",
+  "license": "MIT",
+  "capability": "python-tool",
+  "entry": "main.py",
+  "description": "RFeX Python RF plugin powered by MIT rfex_sdk.py. Estimates per-sector Timing Advance (TA) serving radius vs. vertical downtilt, flags overshooting cells, draws color-coded TA sector wedges on MapCanvas, and generates a TA histogram for Office export.",
+  "homepage": "https://rfex.app/gis",
+  "inputs": [
+    {
+      "key": "max_ta_km",
+      "label": "Max Target TA Radius (km)",
+      "type": "number",
+      "default": 2.5,
+      "min": 0.2,
+      "max": 35.0,
+      "step": 0.1,
+      "help": "Sectors whose estimated P90 TA serving distance exceeds this limit are flagged as Overshooters."
+    },
+    {
+      "key": "beamwidth_deg",
+      "label": "Horizontal Beamwidth (deg)",
+      "type": "number",
+      "default": 65,
+      "min": 15,
+      "max": 360,
+      "step": 5
+    },
+    {
+      "key": "target_band",
+      "label": "Filter Band (optional)",
+      "type": "select",
+      "default": "ALL",
+      "options": ["ALL", "L700", "L850", "L900", "L1800", "L2100", "L2300", "L2600", "N78", "N28"]
+    },
+    {
+      "key": "max_sectors",
+      "label": "Max Sectors to Render",
+      "type": "number",
+      "default": 120,
+      "min": 10,
+      "max": 2000,
+      "step": 10
+    }
+  ]
+}

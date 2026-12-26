@@ -1,0 +1,47 @@
+RFeX GIS & 3D Studio — Freeware End-User License Agreement (EULA)
+Version 1.0 · Effective 2026
+Copyright (c) 2026 Sithu Hein · RFeX Experience Platform (https://rfex.app)
+
+1. GRANT OF FREEWARE LICENSE ("FREE FOREVER")
+You are granted a worldwide, perpetual, royalty-free, non-exclusive license to download,
+install, and run the compiled RFeX GIS & 3D Studio software ("Software") for:
+  (a) Personal, academic, and educational RF / telecom engineering;
+  (b) Commercial telecom operator, vendor, consultant, and enterprise internal workflows;
+  (c) Exporting maps, vector/raster files, drive-test cell files, and engineering reports
+      generated from your own network data.
+
+2. CORE SOURCE PROTECTION & RESTRICTIONS
+The compiled binaries, user interface bundles, and proprietary RFeX core algorithms remain
+the intellectual property of RFeX Platform. You may NOT:
+  (a) Resell, sublicense, rent, or repackage the Software as your own commercial product
+      without written permission;
+  (b) Remove or obscure RFeX copyright notices, branding, or third-party license notices;
+  (c) Reverse engineer, decompile, or extract core source code except where expressly
+      permitted by applicable law.
+
+3. COMMUNITY ADD-IN SDK (MIT LICENSE)
+The RFeX Community Add-In SDK, plugin manifest specification (`plugin.json` v1.0), and
+example Add-Ins located under `sdk/` are separately licensed under the permissive MIT
+License (`sdk/LICENSE-MIT.txt`). You are free to create, share, or sell your own Add-Ins
+(legend packs, SQL audit packs, custom tile sources, and sandboxed web tools).
+
+4. OPTIONAL COMMUNITY SUPPORT
+RFeX GIS & 3D Studio is free forever with no subscriptions, no trials, and no telemetry.
+Optional voluntary support is welcome at https://buymeacoffee.com/sithuhein_rfex.
+
+5. THIRD-PARTY OPEN-SOURCE COMPONENTS & TRADEMARK DISCLAIMER
+This Software incorporates permissively licensed open-source libraries (MIT, Apache-2.0,
+BSD, ISC). Complete copyright and license notices are included in `THIRD_PARTY_NOTICES.md`
+and in the application under Help -> Licenses & Third-Party Notices.
+
+All third-party product and file-format names (including ArcGIS, QGIS, MapInfo, Google
+Earth, and standard telecom cell-file formats) are trademarks or registered trademarks of
+their respective owners and are used strictly to indicate open file-format interoperability.
+RFeX GIS & 3D Studio is an independent implementation and is not affiliated with,
+sponsored by, or endorsed by any third-party trademark holder.
+
+6. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE
+FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.

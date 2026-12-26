@@ -1,0 +1,18 @@
+name: RFeX Community Permissive PR Validator
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  validate-community-contributions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run Permissive License, Language Pack & Python AST Validator
+        run: python scripts/validate_community_pr.py --locales ../locales --plugins ../examples

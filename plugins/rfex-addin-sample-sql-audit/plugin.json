@@ -1,0 +1,31 @@
+{
+  "schema": "rfex-addin/1.0",
+  "id": "rfex-community-rf-audit-sql",
+  "name": "Everyday RF Engineering SQL Audit Pack",
+  "version": "1.0.0",
+  "author": "RFeX Community SDK",
+  "license": "MIT",
+  "capability": "sql-pack",
+  "description": "Adds 3 ready-to-run SQL audits: High Total-Tilt Sectors (>12 deg), Zero-Tilt Overshoot Candidates, and High-Tower Macro Sites (>45 m).",
+  "homepage": "https://rfex.app/gis",
+  "queries": [
+    {
+      "id": "comm_high_tilt",
+      "name": "High Total Tilt Audit (> 12 deg)",
+      "description": "Flags sectors with combined electrical + mechanical downtilt above 12 degrees.",
+      "sql": "SELECT site_id, cell_id, rat, band, azimuth, e_tilt, m_tilt, (e_tilt + m_tilt) AS total_tilt, height FROM cells WHERE (e_tilt + m_tilt) > 12 ORDER BY total_tilt DESC LIMIT 200"
+    },
+    {
+      "id": "comm_zero_tilt_overshoot",
+      "name": "Zero-Tilt Overshoot Risk Audit",
+      "description": "Finds tall macro sectors (> 25 m) running 0 degree total downtilt.",
+      "sql": "SELECT site_id, cell_id, rat, band, height, azimuth, e_tilt, m_tilt, power_dbm FROM cells WHERE height >= 25 AND (e_tilt + m_tilt) <= 0.5 ORDER BY height DESC LIMIT 200"
+    },
+    {
+      "id": "comm_tall_macro",
+      "name": "Tall Macro Towers (> 45 m)",
+      "description": "Lists high-elevation tower sectors useful for clutter clearance and inter-site interference checks.",
+      "sql": "SELECT site_id, cell_id, rat, band, height, azimuth, pci FROM cells WHERE height > 45 ORDER BY height DESC LIMIT 200"
+    }
+  ]
+}

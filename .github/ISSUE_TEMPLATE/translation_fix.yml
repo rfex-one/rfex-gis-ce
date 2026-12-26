@@ -1,0 +1,35 @@
+name: Fix Wrong Translation
+description: Report a mistranslated UI label, telecom term, or instruction in any RFeX GIS language pack.
+title: "[i18n Fix] (<lang_code>): "
+labels: ["i18n", "translation-fix"]
+body:
+  - type: input
+    id: lang_code
+    attributes:
+      label: Language Code
+      placeholder: "e.g. th, id, vi, zh, ja, ko, tr, ur, hi, ar, my"
+    validations:
+      required: true
+  - type: input
+    id: key_or_screen
+    attributes:
+      label: Screen / Key Name
+      placeholder: "e.g. profile.losF1 or Elevation Analysis panel"
+    validations:
+      required: true
+  - type: textarea
+    id: current_vs_suggested
+    attributes:
+      label: Current Text vs. Better Telecom Translation
+      placeholder: |
+        Current: ...
+        Suggested: ...
+    validations:
+      required: true
+  - type: checkboxes
+    id: glossary
+    attributes:
+      label: 3GPP Telecom Term Check
+      options:
+        - label: Standard 3GPP acronyms (RSRP, SINR, PCI, TA, EARFCN, RET, Fresnel F1) are preserved in English.
+          required: true
