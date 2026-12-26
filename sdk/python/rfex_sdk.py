@@ -1,7 +1,7 @@
 """RFeX Community Python Plugin SDK (`rfex_sdk.py`) — MIT License.
 
 Independent, zero-dependency helper that gives telecom RF engineers a 5-line,
-PyQt-free, GPL-free bridge between RFeX GIS & 3D Studio, standalone CLI/Jupyter,
+PyQt-free, GPL-free bridge between RFeX GIS Community Edition, standalone CLI/Jupyter,
 QGIS Processing wrappers, and ArcGIS Python Toolboxes (.pyt).
 
 Copyright (c) 2026 Sithu Hein · RFeX Experience Platform (https://rfex.app)

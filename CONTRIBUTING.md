@@ -1,6 +1,6 @@
 # Contributing to `rfex-gis-ce`
 
-Welcome! This public MIT hub lets telecom engineers worldwide improve translations and share permissive RF plugins for **RFeX GIS & 3D Studio**.
+Welcome! This public MIT hub lets telecom engineers worldwide improve translations and share permissive RF plugins for **RFeX GIS Community Edition**.
 
 ## 1. Fix a Wrong Translation (2 Minutes — No Coding Needed)
 1. Open `locales/<code>.rfexlang.json` (e.g., `th.rfexlang.json`, `id.rfexlang.json`, `ur.rfexlang.json`, `ar.rfexlang.json`).
@@ -10,7 +10,7 @@ Welcome! This public MIT hub lets telecom engineers worldwide improve translatio
 ## 2. Add a New Language Pack
 1. Copy `locales/en.template.rfexlang.json` to `locales/<iso_code>.rfexlang.json`.
 2. Fill in `code`, `english_name`, `native_name`, `direction` (`"ltr"` or `"rtl"`), and translate the keys under `"strings"`.
-3. Partial translations are welcome (missing keys safely fall back to English in RFeX GIS & 3D Studio!).
+3. Partial translations are welcome (missing keys safely fall back to English in RFeX GIS Community Edition!).
 4. Test immediately in your local RFeX app via **Language Picker → Import `.rfexlang.json`**, then open a Pull Request.
 
 ## 3. Build & Share a Python RF Plugin (`rfex-addin/1.1`)

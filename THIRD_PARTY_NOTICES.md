@@ -1,4 +1,4 @@
-# Third-Party Open-Source Notices (`RFeX GIS & 3D / Web Planning Suite v0.1.0`)
+# Third-Party Open-Source Notices (`RFeX GIS Community Edition v1.1.0`)
 
 This product includes software and open geospatial data developed by third parties, all licensed strictly under permissive open-source or open-data licenses (`MIT`, `Apache-2.0`, `BSD-2-Clause`, `BSD-3-Clause`, `ISC`, `Public Domain`, `ODbL`, `CC-BY-4.0`, `CC-BY-SA`, `CDLA-Permissive-2.0`). Zero `GPL`, `AGPL`, or `LGPL` runtime libraries are shipped. All RFeX RF & GIS engineering tools are original implementations based on published 3GPP (`TS 36.101`, `TS 36.213`, `TS 38.104`, `TS 38.214`, `TR 38.901`) and ITU-R specifications.
 

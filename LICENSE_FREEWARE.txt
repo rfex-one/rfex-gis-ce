@@ -1,10 +1,10 @@
-RFeX GIS & 3D Studio — Freeware End-User License Agreement (EULA)
+RFeX GIS Community Edition — Freeware End-User License Agreement (EULA)
 Version 1.0 · Effective 2026
 Copyright (c) 2026 Sithu Hein · RFeX Experience Platform (https://rfex.app)
 
 1. GRANT OF FREEWARE LICENSE ("FREE FOREVER")
 You are granted a worldwide, perpetual, royalty-free, non-exclusive license to download,
-install, and run the compiled RFeX GIS & 3D Studio software ("Software") for:
+install, and run the compiled RFeX GIS Community Edition software ("Software") for:
   (a) Personal, academic, and educational RF / telecom engineering;
   (b) Commercial telecom operator, vendor, consultant, and enterprise internal workflows;
   (c) Exporting maps, vector/raster files, drive-test cell files, and engineering reports
@@ -26,7 +26,7 @@ License (`sdk/LICENSE-MIT.txt`). You are free to create, share, or sell your own
 (legend packs, SQL audit packs, custom tile sources, and sandboxed web tools).
 
 4. OPTIONAL COMMUNITY SUPPORT
-RFeX GIS & 3D Studio is free forever with no subscriptions, no trials, and no telemetry.
+RFeX GIS Community Edition is free forever with no subscriptions, no trials, and no telemetry.
 Optional voluntary support is welcome at https://buymeacoffee.com/sithuhein_rfex.
 
 5. THIRD-PARTY OPEN-SOURCE COMPONENTS & TRADEMARK DISCLAIMER
@@ -37,7 +37,7 @@ and in the application under Help -> Licenses & Third-Party Notices.
 All third-party product and file-format names (including ArcGIS, QGIS, MapInfo, Google
 Earth, and standard telecom cell-file formats) are trademarks or registered trademarks of
 their respective owners and are used strictly to indicate open file-format interoperability.
-RFeX GIS & 3D Studio is an independent implementation and is not affiliated with,
+RFeX GIS Community Edition is an independent implementation and is not affiliated with,
 sponsored by, or endorsed by any third-party trademark holder.
 
 6. DISCLAIMER OF WARRANTY
